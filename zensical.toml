@@ -1,0 +1,90 @@
+# Configuration of the Zensical website
+# See https://zensical.org/docs/setup/basics/
+[project]
+site_name = "Intro to Mermaid"
+site_url = "https://richelbilderbeek.github.io/lesson_mermaid/"
+repo_url = "https://github.com/richelbilderbeek/lesson_mermaid"
+edit_uri = "blob/main/docs/"
+extra_css = ["stylesheets/extra.css"]
+
+nav = [
+  { "Home" = "index.md" },
+  { "Learning outcomes" = "learning_outcomes.md" },
+  { "Schedule" = "schedule.md" },
+  { "Sessions" = [
+      { "First experience" = "sessions/first_experience.md" },
+      { "Mermaid terminology" = "sessions/mermaid_terminology.md" },
+      { "Publishing graphs" = "sessions/publishing_graphs.md" },
+      { "Improving the layout of graphs" = "sessions/improving_layout.md" }
+  ]},
+  { "Misc" = [
+      { "Data" = "data/README.md" },
+      { "Evaluation" = "evaluation.md" },
+      { "Evaluations" = "evaluations/README.md" },
+      { "Lesson plans" = "lesson_plans/README.md" },
+      { "Links" = "misc/links.md" },
+      { "Reflections" = "reflections/README.md" }
+  ]}
+]
+
+# Files that are part of the website, but not in the navigation
+not_in_nav = """
+evaluations/20240416/README.md
+evaluations/20241017/README.md
+evaluations/20250410/README.md
+lesson_plans/20240416/README.md
+lesson_plans/20241017/README.md
+lesson_plans/20250410/README.md
+reflections/20240416/README.md
+reflections/20241017/README.md
+reflections/20250410/README.md
+"""
+
+[project.theme]
+language = "en"
+logo = "logos/r_written.png"
+
+features = [
+  "toc.integrate",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.sections",
+  "navigation.path",
+  "navigation.footer",
+  "navigation.expand",
+  "search.suggest",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.tabs.link",
+  "content.action.edit",
+  "content.action.view"
+]
+
+[project.theme.font]
+text = "Lato"
+code = "JetBrains Mono"
+
+[project.markdown_extensions.toc]
+toc_depth = 2
+permalink = true
+permalink_title = "Anchor link to this section for reference"
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.tables]
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.footnotes]
+[project.markdown_extensions.pymdownx.details]
+[project.markdown_extensions.pymdownx.tabbed]
+alternate_style = true
+[project.markdown_extensions.pymdownx.highlight]
+anchor_linenums = true
+[project.markdown_extensions.pymdownx.inlinehilite]
+[project.markdown_extensions.pymdownx.snippets]
+[project.markdown_extensions.pymdownx.superfences]
+custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }
+]
+[project.markdown_extensions.pymdownx.keys]
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.pymdownx.emoji]
+emoji_index = "zensical.extensions.emoji.twemoji"
+emoji_generator = "zensical.extensions.emoji.to_svg"
