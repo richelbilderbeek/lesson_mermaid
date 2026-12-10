@@ -5,7 +5,7 @@
 [![Check links](https://github.com/richelbilderbeek/lesson_mermaid/actions/workflows/check_links.yaml/badge.svg?branch=master)](https://github.com/richelbilderbeek/lesson_mermaid/actions/workflows/check_links.yaml)
 [![Check Markdown](https://github.com/richelbilderbeek/lesson_mermaid/actions/workflows/check_markdown.yaml/badge.svg?branch=master)](https://github.com/richelbilderbeek/lesson_mermaid/actions/workflows/check_markdown.yaml)
 [![Check spelling](https://github.com/richelbilderbeek/lesson_mermaid/actions/workflows/check_spelling.yaml/badge.svg?branch=master)](https://github.com/richelbilderbeek/lesson_mermaid/actions/workflows/check_spelling.yaml)
-[![Create website](https://github.com/richelbilderbeek/lesson_mermaid/actions/workflows/create_website.yaml/badge.svg?branch=master)](https://github.com/richelbilderbeek/lesson_mermaid/actions/workflows/create_website.yaml)
+[![Create website](https://github.com/richelbilderbeek/lesson_mermaid/actions/workflows/create_zensical_website.yaml/badge.svg?branch=master)](https://github.com/richelbilderbeek/lesson_mermaid/actions/workflows/create_zensical_website.yaml)
 
 <!-- markdownlint-enable MD013 -->
 
